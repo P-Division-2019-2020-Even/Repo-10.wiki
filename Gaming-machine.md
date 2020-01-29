@@ -1,3 +1,3 @@
-# problem definition
+# Problem definition
 
 Design a semi-automatic gaming machine which releases a ball that player has to catch. The player would clear the level if he successfully catches the ball. The machine should not occupy space more than 1.5*2 feet and budget to build it should not exceed 4500 rupees. The game would consists of multiple levels where difficulty keeps on increasing later. It should have an interacting sound system.
