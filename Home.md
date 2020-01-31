@@ -1,9 +1,10 @@
-Welcome to the Repo-10 wiki!
-## <br>Engineering Exploration Team 10
-<br>Team members:
-<br>Amruta Patil : 1621
-<br>Nivedita Pasannavar : 1606
-<br>Sankalp Pattanshetti : 1628
-<br>Subhav : 1609
+# <br>Engineering Exploration Team 10
+## <br>Team members:
+|Name|Roll No.|
+|------|------|
+|Amruta Patil|1621|
+|Nivedita Pasannavar|1606|
+|Sankalp Pattanshetti|1628|
+|Subhav|1609|
 
 
