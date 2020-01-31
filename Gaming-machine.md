@@ -18,3 +18,58 @@ Table 1: Question and Answer
 
 **Problem Definition**
 <br>Design a semi-automatic gaming machine which releases a ball that player has to catch. The player would clear the level if he successfully catches the ball. The machine should not occupy space more than 2X1.5X1 feet and budget to build it should not exceed 4500 rupees. The game would consists of multiple levels where difficulty keeps on increasing later. It should have an interacting sound system.
+
+**1.2 Basic Survey and requirements**
+
+Table 2: Observation from literature survey
+
+|Sl.No|Observation from Surveys| Requirements|
+|---|---|---|
+|1.|Weight of Machine| It should be easy to carry and transportable|
+|2.| Cost| Machine should be built with minimum budget of Rs.4500|
+|3.|levels  |After completing every level ,it should produce some sound|
+|4.| Materials to be used |Materials used to build, must be non toxic and light weight|
+|5.|Display|High score should be displayed|
+
+**1.3 Identifying Client's Objectives**
+
+Step 1: Prepare a list of design objectives
+
+Table 3: Objectives identified
+
+|Sl.No| Objectives|
+|--|--|
+|01| Machine should be Semi-automatic.|
+|02| Machine should be portable.|
+|03| Machine should display score.|
+|04| Machine should have interactive light and sound system .|
+|05| Machine should be User-friendly.|
+
+
+
+ **1.4 Identify the constraints**
+
+
+ Table 4:Identified constraints
+
+|Sl.No|constraints|
+|------|----------|
+|01|Machine should weigh less than 5kg|
+|02|Dimensions: 2x1.5x1 ft|
+|03|Machine should cost less than 4500/-
+|04|Machine should has a minimum playback time of 2 hours|
+|05|Machine should be durable |
+|06|It must be made up of non-toxic material|
+
+ **1.5 Establish Functions**
+
+Table 5: Identified Functions
+
+|Sl.No|Functions|
+|-----|---------|
+|01|Launch the ball|
+|02|Launch the ball at different angles|
+|03|It is a single player game|
+|04|It will display the score|
+|05|It will have an interacting sound system|
+|06|It will have light system|
