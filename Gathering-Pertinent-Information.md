@@ -12,6 +12,7 @@ A machine is considered to be a gaming machine if all of the following apply:<br
 • The outcome of the game is determined by the action of the machine whether or not provision is made for manipulation of the machine by the player and it affords the player:<br>
 *more than an opportunity to play again OR	the opportunity to obtain a monetary prize of any value.  
 
+# Similar gaming machines
+Pinball is a type of arcade game, in which points are scored by a player manipulating one or more metallic balls on a play field inside a glass-covered cabinet called a pinball machine. The primary objective of the game is to score as many points as possible. Many modern pinball machines include a "storyline" where the player must complete certain objectives in a certain fashion to complete the story, usually earning high scores for different methods of completing the game. Different numbers of points are earned when the ball strikes different targets on the play field. A drain is situated at the bottom of the play field, partially protected by player-controlled paddles called flippers. A game ends after all the balls fall into the drain a certain number of times
 
-
-
+[DIY-star-wars-pinball machine](https://www.instructables.com/id/DIY-Star-Wars-Pinball-Machine/)
