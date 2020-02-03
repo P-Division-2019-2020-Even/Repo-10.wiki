@@ -20,3 +20,7 @@ Pinball is a type of arcade game, in which points are scored by a player manipul
 Introducing ball machine Lithium. It has 2 lifts including Keggore1's car lift and ChassisDude98's Quarter Arm Lift. If the car to have better grip than use the thick roller coaster track, but if you want it to turn easier use the thin roller coaster track. The angle used here is the steepest possible angle the car can climb. Lithium also has 6 tracks and 6 new elements. It also contains martb95's spiral panel stairs. 
 
 [lithium ball machine](https://www.instructables.com/id/Make-Arcade-Spinners-From-Old-Ball-Mice/)
+
+Old ball mice are a great cheap solution for spinners, like the ones for playing Breakout, Pong, and some non-ball-based driving games. Not only can you find them for free, but they don't require any drivers, and they come with two optical encoders (one per axis), so you can make controls for two players out of one mouse.
+
+[arcade-ball spinner](https://www.instructables.com/id/Make-Arcade-Spinners-From-Old-Ball-Mice/)
