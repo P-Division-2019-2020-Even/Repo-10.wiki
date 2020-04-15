@@ -1,4 +1,4 @@
-# <br>Engineering Exploration Team 10
+# <br>Engineering Exploration Team 10- 'Catch The Ball'
 ## <br>Team members:
 |Name|Roll No.|
 |------|------|
